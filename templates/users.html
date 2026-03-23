@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Users — Library</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="page-header">
+        <h1>Users</h1>
+        <p>Manage library users — colorful layout</p>
+    </div>
+
+    <div class="sections">
+        <div class="section-card users-card">
+            <h3>Create User</h3>
+            <form id="create-user-form">
+                <input name="name" placeholder="Name" required>
+                <input name="email" placeholder="Email" required>
+                <button type="submit">Create</button>
+            </form>
+        </div>
+
+        <div class="section-card users-card">
+            <h3>List Users</h3>
+            <button id="list-users">Refresh List</button>
+            <div id="users-list" style="margin-top:12px; text-align:left"></div>
+        </div>
+    </div>
+
+    <pre id="response" class="response-box">{}
+</pre>
+
+    <div class="nav-links">
+        <a href="/routes">Back to Routes</a>
+        <a href="/">Home</a>
+    </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Borrow — Library</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="page-header">
+        <h1>Borrow & Return</h1>
+        <p>Borrow and return books</p>
+    </div>
+
+    <div class="sections">
+        <div class="section-card borrow-card">
+            <h3>Borrow Book</h3>
+            <form id="borrow-form">
+                <input name="user_id" type="number" placeholder="User ID" required>
+                <input name="book_id" type="number" placeholder="Book ID" required>
+                <button type="submit">Borrow</button>
+            </form>
+        </div>
+
+        <div class="section-card borrow-card">
+            <h3>Return Book</h3>
+            <form id="return-form">
+                <input name="user_id" type="number" placeholder="User ID" required>
+                <input name="book_id" type="number" placeholder="Book ID" required>
+                <button type="submit">Return</button>
+            </form>
+        </div>
+    </div>
+
+    <pre id="response" class="response-box">{}
+</pre>
+
+    <div class="nav-links">
+        <a href="/routes">Back to Routes</a>
+        <a href="/">Home</a>
+    </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
